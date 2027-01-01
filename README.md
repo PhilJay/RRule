@@ -57,3 +57,7 @@ Transform RRule object to iCalendar RFC 5545 String:
 ```kotlin
 val rfc5545String = rrule.toRFC5545String()
 ```
+
+## More from the author
+
+[Sightline, a macOS app for recording and capturing your screen](https://sightlinemac.com/).
